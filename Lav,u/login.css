@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #888;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    /* Added to center the login card on the screen */
+    justify-content: center; 
+    align-items: center;     
+    padding: 40px 20px;
+}
+
+.login {
+    background-color: black;
+    height: 400px;
+    width: 600px;
+    padding: 40px;
+    border-radius: 20px;
+    display: flex;
+    /* Corrected from 'flex: wrap column;' */
+    flex-direction: column; 
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+}
+h1{
+          color: #e63946;
+        font-size :35px;
+        text-shadow: 0 0 20px #e63946;
+}
+input {
+    width: 80%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+ .login input {
+   padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+    border: 2px solid #f02133;
+    color: #f02133;
+    font-size: 16px;
+    outline: none;
+
+}

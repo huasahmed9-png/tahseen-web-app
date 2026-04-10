@@ -1,0 +1,18 @@
+body{background: #888; 
+    font-family: Arial, sans-serif;}
+button{background: #e63946; color: white;}
+a{
+    background: green; 
+    color: white;
+     padding: 10px;
+      text-decoration: none;
+       display: inline-block; 
+    margin-top: 10px;}
+    .cart-wrapper {
+        color: white;
+        font-size: 18px;
+        margin-bottom: 16px;
+        line-height: 1.4;
+        text-shadow: #e63946 0px 0px 5px;
+
+    }
